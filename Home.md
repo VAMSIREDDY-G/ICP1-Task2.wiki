@@ -1,4 +1,4 @@
-repository created and cloned
+another repository created and cloned
 ![](https://github.com/VAMSIREDDY-G/ICP1-Task2/blob/main/Documentation/Screenshot%20(23).png?raw=true)
 ![](https://github.com/VAMSIREDDY-G/ICP1-Task2/blob/main/Documentation/Screenshot%20(25).png)
 
